@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eccf2d798968754f914efa1441b1e8a, type: 3}
+  m_Name: Unit_Golem
+  m_EditorClassIdentifier: ArcaneTowers.Runtime::ArcaneTowers.Data.UnitData
+  unitId: golem
+  displayName: "\u041F\u0430\u0440\u043E\u0432\u0438\u0439 \u041A\u043E\u043B\u043E\u0441"
+  prefab: {fileID: 8264532061654228104, guid: 3cb96bebbc6ba4d489bb24081872219a, type: 3}
+  icon: {fileID: 21300000, guid: cfa98b24ad4bc9448af4d0e7b48afcc1, type: 3}
+  maxHealth: 1500
+  moveSpeed: 0.78
+  damage: 165
+  attackRange: 0.78
+  detectionRange: 6
+  attackCooldown: 1.6
+  domain: 0
+  allowedTargets: 4
+  projectilePrefab: {fileID: 0}
+  visualScale: 0.8
+  bodyRadius: 0.3
